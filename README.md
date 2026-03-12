@@ -6,7 +6,7 @@ Un pequeño juego web donde controlas la evolución de un anti-átomo mientras s
 
 Puedes jugar aquí:
 
-https://vapits-dev.github.io/anti-atom-evolution/
+https://vapits-dev.github.io/anti-atom-evolution/](https://vapits-dev.github.io/anti-atomic-lomic-evolution-/
 
 ## 🕹️ Controles
 
